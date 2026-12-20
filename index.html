@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vineet Kamat</title>
+<meta name="description" content="Vineet Kamat: projects.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <h1>Vineet Kamat</h1>
+    <p class="links intro"><a href="https://github.com/kamatvvineet-vk">GitHub</a> <a href="https://www.linkedin.com/in/kamatvvineet-vk/">LinkedIn</a></p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <a class="shot" href="./demo/langgraph-run.html" title="Watch a real agent run"><img src="./assets/langgraph-run.png" width="1500" height="863" alt="shadowcortex brain view of a LangGraph run: the coder agent is flagged for retrying the same failing run_tests call three times, with the agents that influenced it traced back"></a>
+      <div class="body">
+        <h3>shadowcortex</h3>
+        <p><b>See your agents think, without touching them.</b> It reads what AI agents already log (Claude Code sessions, and OpenTelemetry traces from LangGraph, the OpenAI Agents SDK and CrewAI) and shows each run as a living brain you can replay.</p>
+        <ul>
+          <li><b>Detects failures:</b> retry loops, runaway spawning, stalls and message storms.</li>
+          <li><b>Explains runs:</b> the route agents took, what each one cost, and which runs stand out.</li>
+          <li><b>Suggests fixes</b> from the evidence: a hook, a rule, a cheaper routing step.</li>
+          <li><b>Private by design:</b> runs locally and keeps names, counts and timings, never prompts or content.</li>
+        </ul>
+        <p class="links"><a class="btn" href="./demo/langgraph-run.html">Watch a real agent run</a> <a class="btn alt" href="./demo/web/?n=5000&amp;brain=1">Try the simulator</a> <a class="btn alt" href="https://github.com/kamatvvineet-vk/shadowcortex">View on GitHub</a></p>
+        <p class="muted">The run is a small LangGraph demo team on Claude Haiku. Its tests are set up to fail at first, and the coder gets caught re-running them without changing anything.</p>
+      </div>
+    </article>
+    <figure class="secondary">
+      <a href="./demo/web/?n=5000&amp;brain=1" title="Try the simulator"><img src="./assets/simulator-5000.png" width="1500" height="863" alt="The simulator with 5,000 agents placed in brain regions by role" loading="lazy"></a>
+      <figcaption>The built-in simulator with 5,000 made-up agents, placed in brain regions by what they do.</figcaption>
+    </figure>
+
+    <h3 class="sub">How it works</h3>
+    <ol class="steps">
+      <li><b>Your agents run as usual.</b> Claude Code already writes session logs, and agent frameworks can export OpenTelemetry traces.</li>
+      <li><b>shadowcortex reads them on your machine.</b> It keeps names, counts and timings, and drops prompts, replies and file contents.</li>
+      <li><b>You replay the run.</b> Watch who talked to whom, jump to what went wrong, and trace back what led to it.</li>
+    </ol>
+
+    <h3 class="sub">Run it yourself</h3>
+    <p class="note">You need Node.js 22 or newer. It has no runtime dependencies.</p>
+    <pre><code>npx shadowcortex</code></pre>
+    <p class="note">Then open <code>http://127.0.0.1:4777/</code> and pick a Claude Code session, or the simulator. It's an early version (0.1), open source under the MIT license, and also <a href="https://www.npmjs.com/package/shadowcortex">on npm</a>.</p>
+  </section>
+
+</main>
+
+<footer class="wrap foot" id="contact">
+  <ul class="contact">
+    <li><a href="https://github.com/kamatvvineet-vk">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/kamatvvineet-vk/">LinkedIn</a></li>
+  </ul>
+  <span class="muted">© 2026 Vineet Kamat</span>
+</footer>
+</body>
+</html>
